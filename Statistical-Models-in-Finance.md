@@ -3,7 +3,7 @@ $\bar{R_i} = \frac{1}{n} \sum^n_{i=1} R_{it}, \sigma_i^2 = \frac{1}{n-1} \sum^n_
 $Cov(R_i, R_j) = \sigma_{ij} = \frac{1}{n-1} \sum^n_{i=1} (R_{it} - \bar{R_i}) (R_{ji} - \bar{R_j})$.  
   
 
-***
+**
   
 Then, what we want to do?  
 $\min V(x_A R_A + x_B R_B)$ subject to $x_A + x_B = 1$.  
